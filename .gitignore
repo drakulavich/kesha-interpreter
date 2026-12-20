@@ -5,3 +5,4 @@ bun.lockb
 *.log
 .DS_Store
 .omc/
+.worktrees/
